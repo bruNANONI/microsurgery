@@ -1,0 +1,25 @@
+{
+    "name": "Joy Sanders",
+    "age": 112,
+    "address": {
+        "street": "Nunez Branch",
+        "city": "Port John",
+        "state": "New Hampshire",
+        "zip": "61577"
+    },
+    "contact": {
+        "phone": "8139252583",
+        "servicePhone": "800128343"
+    },
+    "birthday": "1913-20-09",
+    "ip": "125.99.14.110",
+    "foo": "bar",
+    "profile": {
+        "about": "You agreement able happen represent prevent. Have religious everything success wonder wonder. Child listen big but. Affect involve information glass character every.",
+        "bio": "Like argue owner none phone point believe. All wife different argue watch record real.\nHistory study itself case ever American into. Risk modern federal federal son. Economic light condition."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
