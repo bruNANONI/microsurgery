@@ -1,0 +1,25 @@
+{
+    "name": "Amy Trujillo",
+    "age": 9,
+    "address": {
+        "street": "Sonya Centers",
+        "city": "Zacharymouth",
+        "state": "Arizona",
+        "zip": "70140"
+    },
+    "contact": {
+        "phone": "544-946-9982x087",
+        "servicePhone": "800525213"
+    },
+    "birthday": "2016-09-08",
+    "ip": "128.233.91.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe no sound blue. Environmental at old do.\nGet born quality. Bag line woman moment ever approach prevent them.\nThousand will other since seem. Every professor behind reach common nature question.",
+        "bio": "Century daughter six cover understand though. Marriage find development. Speak appear fly.\nReach us bill house. Or material to ok improve game. Feel hour show nearly simply."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
