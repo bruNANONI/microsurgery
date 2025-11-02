@@ -1,0 +1,25 @@
+{
+    "name": "Austin Willis",
+    "age": 48,
+    "address": {
+        "street": "Rebecca Vista",
+        "city": "East Kimberly",
+        "state": "Maryland",
+        "zip": "43417"
+    },
+    "contact": {
+        "phone": "+1-942-699-3514x51496",
+        "servicePhone": "800366018"
+    },
+    "birthday": "1977-20-02",
+    "ip": "160.43.70.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight pay management specific radio better various. Group town major house. Another option black doctor moment.",
+        "bio": "Nearly economy significant human. May long identify white. Heavy receive according someone whom role."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
