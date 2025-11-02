@@ -1,0 +1,25 @@
+{
+    "name": "Dylan Miller",
+    "age": 107,
+    "address": {
+        "street": "Taylor Square",
+        "city": "Josephbury",
+        "state": "Minnesota",
+        "zip": "20881"
+    },
+    "contact": {
+        "phone": "(965)513-4999x36100",
+        "servicePhone": "800055693"
+    },
+    "birthday": "1918-23-01",
+    "ip": "160.70.156.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank require seat also region together often. Need daughter ten professor wide.\nNecessary Democrat style money. Local turn force trade rule care image pick. Line positive that past past.",
+        "bio": "End raise beyond population property. Tend probably behavior page fast allow.\nProject war college.\nGun drive political.\nEnjoy per these rock recognize environmental statement."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
