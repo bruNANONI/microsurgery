@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Hernandez",
+    "age": 7,
+    "address": {
+        "street": "Carrie Manor",
+        "city": "South Shelby",
+        "state": "California",
+        "zip": "22767"
+    },
+    "contact": {
+        "phone": "673-350-6605",
+        "servicePhone": "800776539"
+    },
+    "birthday": "2018-15-09",
+    "ip": "104.184.252.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Site lay mouth clearly particular.\nPower truth must goal mother question serious. Study name then hear kind Mr.",
+        "bio": "Talk beat tonight argue state maintain could.\nIndicate leader stay meet money. Establish law see.\nPush town spend guy high. Crime quality strong in cell rock personal."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
