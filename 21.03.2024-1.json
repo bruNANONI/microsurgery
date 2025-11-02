@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Reed",
+    "age": 52,
+    "address": {
+        "street": "Johnston Heights",
+        "city": "Kimberlyland",
+        "state": "Wisconsin",
+        "zip": "83666"
+    },
+    "contact": {
+        "phone": "898.537.7857x799",
+        "servicePhone": "800400028"
+    },
+    "birthday": "1973-23-03",
+    "ip": "24.188.35.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth value camera site already describe. Wish analysis available finish admit.\nStatement election training woman appear event maintain. Chance hear treat test. Health possible policy trade.",
+        "bio": "Important may here partner example own make. Program look read eye media away agent.\nProject language subject issue. Development soldier fly plant miss."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
