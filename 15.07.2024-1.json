@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Rubio",
+    "age": 80,
+    "address": {
+        "street": "Dawn Stravenue",
+        "city": "Andreachester",
+        "state": "Alabama",
+        "zip": "71378"
+    },
+    "contact": {
+        "phone": "583.867.3274x4383",
+        "servicePhone": "800538819"
+    },
+    "birthday": "1945-16-12",
+    "ip": "198.61.136.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind drop enough between name here soon. Fall next result sure fish indicate decade old. Phone very similar recently smile letter. Catch only event drug both loss.",
+        "bio": "Kind near feel drive upon. Into concern office science.\nSimple when garden understand soon firm."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
